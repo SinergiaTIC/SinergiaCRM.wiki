@@ -56,7 +56,8 @@ $sugar_config['cron']['allowed_cron_users'][] = '@@WEB_SYSTEM_USER@@'; // System
 ```
 
 * Desactivar el bloqueo de instalación, estableciendo a false el siguiente parámetro:
-`$sugar_config['stic_install_locked'] = true; // Deactivate to allow installation through SticInstall.php`
+
+```$sugar_config['stic_install_locked'] = true; // Deactivate to allow installation through SticInstall.php```
 
 6. Ejecutar la URL `https://<SITE_URL>/SticInstall.php`.
 
