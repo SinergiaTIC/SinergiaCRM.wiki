@@ -64,7 +64,7 @@ Esperar unos segundos hasta que el proceso acabe de ejecutarse y nos muestre el 
 
 > Se ha detectado que con algunos navegadores el proceso no acaba correctamente en la primera ejecución. En ese caso, volver a refrescar la página hasta que aparezca el mensaje de que la instalación finalizó correctamente.
 
-En este momento ya se puede acceder a la aplicación a través de la URL `https://url_sinergiacrm/` con uno de estos dos usuarios:
+En este momento ya se puede acceder a la aplicación a través de la URL `https://<SITE_URL>/` con uno de estos dos usuarios:
 * Usuario: `admin`
 * Contraseña: `admin`
 
