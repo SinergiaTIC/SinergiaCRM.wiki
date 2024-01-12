@@ -68,6 +68,7 @@ En este momento ya se puede acceder a la aplicación a través de la URL `https:
 * Usuario: `admin`
 * Contraseña: `admin`
 
+
 * Usuario: `sinergiacrm`
 * Contraseña: `sinergiacrm`
 
