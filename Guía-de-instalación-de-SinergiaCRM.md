@@ -5,27 +5,37 @@ MariaDB / MySQL : Versión recomendada 10.2.41
 
 Recomendado trabajar con Debian o derivados. Aunque también funcionará con otros sistemas operativos.
 
-Instalación:
+## Instalación:
 
-Obtener la última versión de SinergiaCRM.
-1- Descargando el Zip de la última release: https://github.com/SinergiaTIC/SinergiaCRM/releases
-2- Clonando la rama master del repositorio:
-`git clone --depth 1 --branch master git@github.com:SinergiaTIC/SinergiaCRM.git
+1. Obtener la última versión de SinergiaCRM.
+* Descargando el Zip de la última release: https://github.com/SinergiaTIC/SinergiaCRM/releases
+* Clonando la rama master del repositorio:
+`git clone --depth 1 --branch master git@github.com:SinergiaTIC/SinergiaCRM.git `
 
-Descomprimir o ubicar todos los ficheros en la carpeta pública del servidor web.
+2. Descomprimir o ubicar todos los ficheros en la carpeta pública del servidor web.
 
-Cambiar los permisos, usuario y grupo de todos los ficheros.
-`chmod -R 775 .`
-`chown -R <usuario_servidor_web>:<grupo_servidor_web> .`
-Normalmente el `usuario_servidor_web` y `grupo_servidor_web` por defecto es `www-data`.
+3. Cambiar los permisos de todos los ficheros de la aplicación:
 
-Es recomendado incluir a nuestro usuario de sistema operativo al grupo del servidor web. 
-`sudo usermod -a -G grupo_servidor_web usuario_sistema_operativo`
+```
+chmod -R 775 .
+```
+4. Asignar el usuario y grupo (`WEB_SYSTEM_USER` y `WEB_SYSTEM_GROUP`) configurado en el servidor web para todos los ficheros. 
 
-Preparar las variables de configuración de SinergiaCRM:
+```
+chown -R <WEB_SYSTEM_USER>:<WEB_SYSTEM_GROUP> .
+```
+Por defecto, normalmente es `www-data`.
 
-Copiar el fichero `SticInstall/config_override.php` a la raíz de la aplicación.
-Modificar cada una de las variables que tienen @@..@@.
+Es recomendado incluir a nuestro usuario de sistema operativo (OS_USER) al grupo del servidor web. 
+
+```
+sudo usermod -a -G <WEB_SYSTEM_GROUP> <OS_USER>
+```
+
+5. Preparar las variables de configuración de SinergiaCRM:
+
+* Copiar el fichero `SticInstall/config_override.php` a la raíz de la aplicación.
+* Modificar cada una de las variables que contienen @@..@@.
 ```
 $sugar_config['DHA_templates_default_lang'] = '@@SHORT_LANGUAGE_CODE@@'; // [es|ca|gl|en ....]
 $sugar_config['dbconfig']['db_host_name'] = '@@DB_HOST_NAME@@';  // 
@@ -44,17 +54,19 @@ $sugar_config['unique_key'] = '@@UNIQUE_KEY@@'; // 32 alphanumeric characters. O
 $sugar_config['cron']['allowed_cron_users'][] = '@@WEB_SYSTEM_USER@@'; // System user with access to installation files. Usually www-data
 ```
 
-Desactivar el bloqueo de instalación, estableciendo a false el siguiente parámetro:
+* Desactivar el bloqueo de instalación, estableciendo a false el siguiente parámetro:
 `$sugar_config['stic_install_locked'] = true; // Deactivate to allow installation through SticInstall.php`
 
-Ejecutar la URL `https://url_sinergiacrm/SticInstall.php`.
+6. Ejecutar la URL `https://<SITE_URL>/SticInstall.php`.
 
-Esperar unos segundos hasta que el proceso acaba de ejecutarse y nos muestra de instalación correcta. Se ha detectado que con algunos navegadores el proceso no acaba correctamente en la primera ejecución. En ese caso, volver a refrescar la página hasta que aparezca el mensaje de que la instalación ya se realizó correctamente.
+Esperar unos segundos hasta que el proceso acabe de ejecutarse y nos muestre el mensaje `Installation completed successfully`. 
+
+> Se ha detectado que con algunos navegadores el proceso no acaba correctamente en la primera ejecución. En ese caso, volver a refrescar la página hasta que aparezca el mensaje de que la instalación finalizó correctamente.
 
 En este momento ya se puede acceder a la aplicación a través de la URL `https://url_sinergiacrm/` con uno de estos dos usuarios:
-Usuario: admin
-Contraseña: admin
+* Usuario: `admin`
+* Contraseña: `admin`
 
-Usuario: sinergiacrm
-Contraseña: sinergiacrm
+* Usuario: `sinergiacrm`
+* Contraseña: `sinergiacrm`
 
