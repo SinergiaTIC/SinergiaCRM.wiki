@@ -72,3 +72,5 @@ En este momento ya se puede acceder a la aplicación a través de la URL `https:
 * Contraseña: `sinergiacrm`
 
 ## Guía de actualización de SinergiaCRM
+
+En construcción...
