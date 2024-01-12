@@ -1,9 +1,9 @@
 ## Requisitos del servidor:
-Apache / Ngix
-PHP 7.4
-MariaDB / MySQL : Versión recomendada 10.2.41
+* Apache / Ngix
+* PHP 7.4
+* MariaDB / MySQL : Versión recomendada 10.2.41
 
-Recomendado trabajar con Debian o derivados. Aunque también funcionará con otros sistemas operativos.
+> Recomendado trabajar con Debian o derivados. Aunque también funcionará con otros sistemas operativos.
 
 ## Instalación:
 
