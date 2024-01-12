@@ -1,12 +1,12 @@
-# Guía de instalación
-## Requisitos del servidor
+## Guía de instalación de SinergiaCRM
+### Requisitos del servidor
 * Apache / Ngix
 * PHP 7.4
 * MariaDB / MySQL : Versión recomendada 10.2.41
 
 > Recomendado trabajar con Debian o derivados. Aunque también funcionará con otros sistemas operativos.
 
-## Instalación
+### Instalación
 
 1. Obtener la última versión de SinergiaCRM.
 * Descargando el Zip de la última release: https://github.com/SinergiaTIC/SinergiaCRM/releases
@@ -71,3 +71,4 @@ En este momento ya se puede acceder a la aplicación a través de la URL `https:
 * Usuario: `sinergiacrm`
 * Contraseña: `sinergiacrm`
 
+## Guía de actualización de SinergiaCRM
