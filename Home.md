@@ -65,12 +65,8 @@ Esperar unos segundos hasta que el proceso acabe de ejecutarse y nos muestre el 
 > Se ha detectado que con algunos navegadores el proceso no acaba correctamente en la primera ejecución. En ese caso, volver a refrescar la página hasta que aparezca el mensaje de que la instalación finalizó correctamente.
 
 En este momento ya se puede acceder a la aplicación a través de la URL `https://<SITE_URL>/` con uno de estos dos usuarios:
-* Usuario: `admin`
-* Contraseña: `admin`
-
-
-* Usuario: `sinergiacrm`
-* Contraseña: `sinergiacrm`
+1.  Usuario / Contraseña: `admin` / `admin`
+2.  Usuario / Contraseña `sinergiacrm` / `sinergiacrm`
 
 ## Guía de actualización de SinergiaCRM
 
