@@ -16,7 +16,7 @@ This page describes the recommended software, hardware, and infrastructure requi
 | Web Server | Apache 2.4+ or Nginx |
 | PHP | 8.4 |
 | Database | MariaDB 10.11.15 |
-| Cron | Every minute |
+| Cron | Every hour |
 | HTTPS | Recommended for production |
 
 ---
