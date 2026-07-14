@@ -1,8 +1,8 @@
-# Cron Jobs
+# Cron jobs
 
 After completing the installation, configure a cron job to execute the scheduled background tasks. 
 
-## Option 1 (Recommended): PHP CLI
+## Option 1 (recommended): PHP CLI
 
 Run `cron.php` using PHP CLI.
 
@@ -16,7 +16,7 @@ This is the recommended configuration.
 
 ---
 
-## Option 2: HTTP Request
+## Option 2: HTTP request
 
 If your hosting provider only supports HTTP requests, configure the cron service to periodically call:
 
