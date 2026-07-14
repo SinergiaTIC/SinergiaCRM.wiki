@@ -74,6 +74,7 @@ GRANT ALL PRIVILEGES ON sinergiacrm.* TO 'sinergiacrm'@'localhost';
 
 FLUSH PRIVILEGES;
 
+
 ## 6. Configure SinergiaCRM
 
 Copy the installation template to the application root.
