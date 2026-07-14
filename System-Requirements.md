@@ -117,7 +117,7 @@ For large organizations or installations with many concurrent users, email proce
 
 A cron service is required in production environments.
 
-Scheduled tasks should be executed every minute.
+Scheduled tasks should be executed every hour.
 
 The recommended method is running:
 
@@ -200,4 +200,4 @@ A typical production deployment consists of:
 - 8 GB RAM
 - 50 GB SSD storage
 - HTTPS enabled
-- Cron running every minute
+- Cron running every hour
