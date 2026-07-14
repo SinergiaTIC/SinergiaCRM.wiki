@@ -8,9 +8,9 @@ This page describes the recommended software, hardware and infrastructure requir
 
 ---
 
-# Compatibility Matrix
+# Compatibility matrix
 
-| Component | Recommended Version |
+| Component | Recommended version |
 |-----------|---------------------|
 | Operating System | Debian 12 or newer |
 | Web Server | Apache 2.4+ or Nginx |
