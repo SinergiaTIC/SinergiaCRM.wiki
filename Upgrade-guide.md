@@ -1,4 +1,4 @@
-# Upgrade Guide
+# Upgrade guide
 
 Upgrading SinergiaCRM consists of two steps.
 
