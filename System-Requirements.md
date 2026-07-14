@@ -8,6 +8,19 @@ This page describes the recommended software, hardware, and infrastructure requi
 
 ---
 
+# Compatibility Matrix
+
+| Component | Recommended Version |
+|-----------|---------------------|
+| Operating System | Debian 12 or newer |
+| Web Server | Apache 2.4+ or Nginx |
+| PHP | 8.4 |
+| Database | MariaDB 10.11.15 |
+| Cron | Every minute |
+| HTTPS | Recommended for production |
+
+---
+
 # Operating System
 
 The recommended operating system is:
@@ -33,7 +46,7 @@ Required version:
 
 - PHP 8.4
 
-### Required PHP extensions
+## Required PHP extensions
 
 The following PHP extensions must be enabled:
 
@@ -66,21 +79,21 @@ Supported database engines:
 - MariaDB
 - MySQL
 
-Recommended version:
+**Recommended version:**
 
-- MariaDB 10.2.41
+- MariaDB 10.11.15
 
-UTF-8 (utf8mb4) support is strongly recommended.
+UTF-8 (`utf8mb4`) support is strongly recommended.
 
 ---
 
 # Hardware
 
-Hardware requirements depend on the number of users, enabled modules, scheduled jobs, and external integrations.
+Hardware requirements depend on the number of users, enabled modules, scheduled jobs and external integrations.
 
 ## Small deployments
 
-Suitable for development, testing, demonstrations or small organizations.
+Suitable for development, testing, demonstrations or organizations with a small number of users.
 
 - 2 CPU cores
 - 4 GB RAM
@@ -96,7 +109,7 @@ Recommended for most production environments.
 
 ## Large deployments
 
-For large organizations or installations with many concurrent users, email processing, imports, scheduled jobs and integrations, additional CPU, memory and storage should be allocated according to the expected workload.
+For large organizations or installations with many concurrent users, email processing, scheduled jobs and external integrations, allocate additional CPU, memory and storage according to the expected workload.
 
 ---
 
@@ -131,7 +144,7 @@ A typical deployment includes:
 - Apache or Nginx
 - PHP 8.4
 - MariaDB or MySQL
-- Persistent storage for the application files
+- Persistent storage for application files
 - Persistent storage for the database
 
 Although the project does not currently provide official Docker images or Docker Compose configurations, SinergiaCRM is compatible with containerized deployments.
@@ -140,7 +153,7 @@ Although the project does not currently provide official Docker images or Docker
 
 # Browser Compatibility
 
-The latest versions of the following browsers are recommended:
+The latest stable versions of the following browsers are recommended:
 
 - Google Chrome
 - Mozilla Firefox
@@ -182,9 +195,9 @@ A typical production deployment consists of:
 - Debian 12
 - Apache 2.4
 - PHP 8.4
-- MariaDB 10.2.41
+- MariaDB 10.11.15
 - 4 CPU cores
 - 8 GB RAM
-- 50 GB SSD
+- 50 GB SSD storage
 - HTTPS enabled
 - Cron running every minute
