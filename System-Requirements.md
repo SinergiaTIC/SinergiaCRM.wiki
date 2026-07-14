@@ -5,9 +5,9 @@
 The recommended platform for running SinergiaCRM is:
 
 - Debian 12 (or newer)
-- Apache 2.4
+- Apache 2.4 (or newer)
 - PHP 8.4
-- MariaDB 10.2.41
+- MariaDB 10.11.15 (or newer)
 
 Although SinergiaCRM can run on other Linux distributions and web servers, this is the environment used during development and testing.
 
@@ -33,4 +33,4 @@ Supported databases:
 
 Recommended version:
 
-- MariaDB 10.2.41
+- MariaDB 10.11.15
