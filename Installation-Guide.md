@@ -57,6 +57,23 @@ sudo usermod -a -G <WEB_SYSTEM_GROUP> <OS_USER>
 
 ## 5. Configure SinergiaCRM
 
+Before starting the configuration, make sure that a database has been created for SinergiaCRM.
+
+The database server must be running and the database user must have the required permissions to create and modify tables, indexes and data.
+
+Create an empty database and a dedicated database user before continuing with the installation.
+
+Example (MariaDB):
+
+```sql
+CREATE DATABASE sinergiacrm CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci;
+
+CREATE USER 'sinergiacrm'@'localhost' IDENTIFIED BY 'your_secure_password';
+
+GRANT ALL PRIVILEGES ON sinergiacrm.* TO 'sinergiacrm'@'localhost';
+
+FLUSH PRIVILEGES;
+
 Copy the installation template to the application root.
 
 ```bash
