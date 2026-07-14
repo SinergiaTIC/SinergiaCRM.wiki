@@ -1,6 +1,6 @@
 # Cron Jobs
 
-After completing the installation, configure a cron job to execute the scheduled background tasks.
+After completing the installation, configure a cron job to execute the scheduled background tasks. 
 
 ## Option 1 (Recommended): PHP CLI
 
@@ -40,3 +40,5 @@ Without a working cron job, scheduled tasks such as:
 - Background maintenance tasks
 
 will not run.
+
+Once an hour cron would be sufficient for the system to work as required.
