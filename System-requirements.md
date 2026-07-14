@@ -1,6 +1,6 @@
-# System Requirements
+# System requirements
 
-This page describes the recommended software, hardware, and infrastructure requirements for running SinergiaCRM.
+This page describes the recommended software, hardware and infrastructure requirements for running SinergiaCRM.
 
 > **Recommended environment**
 >
@@ -21,13 +21,13 @@ This page describes the recommended software, hardware, and infrastructure requi
 
 ---
 
-# Operating System
+# Operating system
 
 The recommended operating system is:
 
 - Debian 12 (or newer)
 
-Other modern Linux distributions should also work, provided they support the required versions of PHP, the web server, and the database.
+Other modern Linux distributions should also work, provided they support the required versions of PHP, the web server and the database.
 
 ---
 
@@ -113,11 +113,11 @@ For large organizations or installations with many concurrent users, email proce
 
 ---
 
-# Cron Service
+# Cron service
 
 A cron service is required in production environments.
 
-Scheduled tasks should be executed every hour.
+Scheduled tasks should be executed, at least, every hour.
 
 The recommended method is running:
 
@@ -151,7 +151,7 @@ Although the project does not currently provide official Docker images or Docker
 
 ---
 
-# Browser Compatibility
+# Browser compatibility
 
 The latest stable versions of the following browsers are recommended:
 
@@ -164,7 +164,7 @@ JavaScript and cookies must be enabled.
 
 ---
 
-# Network Requirements
+# Network requirements
 
 For production environments, the following are recommended:
 
@@ -175,7 +175,7 @@ For production environments, the following are recommended:
 
 ---
 
-# File Permissions
+# File permissions
 
 The application files must be owned by the web server user and group.
 
@@ -188,7 +188,7 @@ Read and write permissions are required for the directories used by SinergiaCRM 
 
 ---
 
-# Recommended Production Environment
+# Recommended production environment
 
 A typical production deployment consists of:
 
@@ -200,4 +200,4 @@ A typical production deployment consists of:
 - 8 GB RAM
 - 50 GB SSD storage
 - HTTPS enabled
-- Cron running every hour
+- Cron running at least every hour
