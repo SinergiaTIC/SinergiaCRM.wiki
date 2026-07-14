@@ -73,7 +73,7 @@ CREATE USER 'sinergiacrm'@'localhost' IDENTIFIED BY 'your_secure_password';
 GRANT ALL PRIVILEGES ON sinergiacrm.* TO 'sinergiacrm'@'localhost';
 
 FLUSH PRIVILEGES;
-
+```
 
 ## 6. Configure SinergiaCRM
 
