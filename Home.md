@@ -1,16 +1,16 @@
-# SinergiaCRM Documentation
+# SinergiaCRM documentation
 
 Welcome to the SinergiaCRM documentation.
 
-## Getting Started
+## Getting started
 
-- [System Requirements](System-Requirements)
-- [Installation Guide](Installation-Guide)
-- [Cron Jobs](Cron-Jobs)
-- [Upgrade Guide](Upgrade-Guide)
+- [System requirements](System-requirements)
+- [Installation guide](Installation-guide)
+- [Cron jobs](Cron-jobs)
+- [Upgrade guide](Upgrade-guide)
 - [Troubleshooting](Troubleshooting)
 
-## Source Code
+## Source code
 
 - Repository: https://github.com/SinergiaTIC/SinergiaCRM
 - Releases: https://github.com/SinergiaTIC/SinergiaCRM/releases
