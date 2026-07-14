@@ -55,7 +55,7 @@ sudo usermod -a -G <WEB_SYSTEM_GROUP> <OS_USER>
 
 ---
 
-## 5. Configure SinergiaCRM
+## 5. Create database
 
 Before starting the configuration, make sure that a database has been created for SinergiaCRM.
 
@@ -73,6 +73,8 @@ CREATE USER 'sinergiacrm'@'localhost' IDENTIFIED BY 'your_secure_password';
 GRANT ALL PRIVILEGES ON sinergiacrm.* TO 'sinergiacrm'@'localhost';
 
 FLUSH PRIVILEGES;
+
+## 6. Configure SinergiaCRM
 
 Copy the installation template to the application root.
 
@@ -118,7 +120,7 @@ $sugar_config['stic_install_locked'] = false;
 
 ---
 
-## 6. Run the installer
+## 7. Run the installer
 
 Open:
 
@@ -136,7 +138,7 @@ Installation completed successfully
 
 ---
 
-## 7. Log in
+## 8. Log in
 
 Open:
 
